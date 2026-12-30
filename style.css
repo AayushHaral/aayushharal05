@@ -1515,11 +1515,31 @@ ul {
     height: 100%;
     object-fit: cover;
     object-position: center;
-    transition: transform var(--transition-slow);
+    transition: transform var(--transition-slow), filter var(--transition-normal);
 }
 
 .project-card:hover .project-thumb {
     transform: scale(1.05);
+}
+
+.projects-grid--single .project-media-wrapper--blurred {
+    padding: 0;
+    overflow: hidden;
+}
+
+.projects-grid--single .project-thumb--blurred {
+    object-fit: cover;
+    border-radius: 0;
+}
+
+.project-thumb--blurred {
+    filter: blur(6px);
+    transform: scale(1.08);
+}
+
+.project-card:hover .project-thumb--blurred {
+    filter: blur(8px);
+    transform: scale(1.1);
 }
 
 .project-badge {
