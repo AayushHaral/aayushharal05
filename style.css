@@ -1927,6 +1927,9 @@ ul {
 .workshops-container {
     max-width: 960px;
     margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
 }
 
 .workshop-card {
@@ -1959,6 +1962,21 @@ ul {
     object-fit: cover;
     object-position: center;
     transition: transform var(--transition-slow);
+}
+
+.workshop-preview-photo {
+    background: #0B101C;
+    padding: 0.75rem;
+}
+
+[data-theme="light"] .workshop-preview-photo {
+    background: var(--bg-secondary);
+}
+
+.workshop-cert-img--photo {
+    object-fit: contain;
+    border-radius: calc(var(--radius-md) - 2px);
+    box-shadow: var(--shadow-sm);
 }
 
 .workshop-card:hover .workshop-cert-img {
