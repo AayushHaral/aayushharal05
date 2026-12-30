@@ -317,7 +317,7 @@ def create_resume_pdf(filename="resume.pdf"):
         ("Backend", "Java, PHP, Python"),
         ("Databases", "MySQL, MongoDB"),
         ("Developer Tools", "Git, GitHub, VS Code"),
-        ("Languages", "English, Hindi, Marathi"),
+        ("Languages", "Marathi, Hindi, English"),
     ]
     for label, items in skills:
         story.append(Paragraph(f"<b>{label}:</b> {items}", styles["skill_line"]))
