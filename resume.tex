@@ -1,0 +1,167 @@
+%------------------------------------------------------------------------------
+% Aayush Anil Haral — Classic Monochrome LaTeX Resume (Overleaf Ready)
+%------------------------------------------------------------------------------
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage[margin=0.5in]{geometry}
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\pagestyle{empty}
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Section formatting (pure black, thin horizontal rule)
+\titleformat{\section}{
+  \vspace{-5pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\titlerule \vspace{-4pt}]
+
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{#1 \vspace{-2pt}}
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small #3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.0\textwidth}{l@{\extracolsep{\fill}}r}
+      \small #1 & #2 \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.18in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-4pt}}
+
+\begin{document}
+
+%----------HEADER----------
+\begin{center}
+    {\Huge \bfseries AAYUSH ANIL HARAL} \\ \vspace{2pt}
+    {\small Computer Engineering Student $|$ Aspiring Full-Stack Developer} \\ \vspace{3pt}
+    \small
+    \href{tel:+919834869758}{+91 98348 69758} $|$
+    \href{mailto:aayushharal05@gmail.com}{aayushharal05@gmail.com} $|$
+    Nashik, Maharashtra, India \\
+    \href{https://aayushharal.vercel.app/}{aayushharal.vercel.app} $|$
+    \href{https://www.linkedin.com/in/aayush-haral-8b4113305}{linkedin.com/in/aayush-haral-8b4113305} $|$
+    \href{https://github.com/aayush-haral}{github.com/aayush-haral}
+\end{center}
+\vspace{-8pt}
+
+%----------SUMMARY----------
+\section{Summary}
+\small{Computer Engineering student with hands-on experience in web and software development using HTML5, CSS3, JavaScript, React.js, PHP, Java, Python, MySQL, and MongoDB. Passionate about clean code, modern web technologies, and building practical software solutions. Seeking an opportunity as a Software Developer or Full-Stack Developer to apply technical skills and contribute to real-world engineering projects.}
+
+%----------EDUCATION----------
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Guru Gobind Singh College of Engineering and Research Centre}{Nashik, Maharashtra}
+    {Bachelor of Engineering (B.E.) in Computer Engineering --- SPPU}{2023 -- Present (Pursuing)}
+  \resumeSubheading
+    {State Board of Maharashtra --- Higher Secondary Certificate (HSC)}{2022 -- 2023}
+    {Science Stream (Physics, Chemistry, Mathematics)}{Percentage: 71\%}
+  \resumeSubheading
+    {State Board of Maharashtra --- Secondary School Certificate (SSC)}{2019 -- 2020}
+    {High School Education}{Percentage: 82\%}
+\resumeSubHeadingListEnd
+
+%----------TECHNICAL SKILLS----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.1in, label={}]
+    \small{\item{
+     \textbf{Frontend:} HTML5, CSS3, JavaScript (ES6+), React.js \\
+     \textbf{Backend:} Java, PHP, Python \\
+     \textbf{Databases:} MySQL, MongoDB \\
+     \textbf{Developer Tools:} Git, GitHub, VS Code \\
+     \textbf{Languages:} English, Hindi, Marathi
+    }}
+\end{itemize}
+\vspace{-8pt}
+
+%----------PROJECTS----------
+\section{Projects}
+\resumeSubHeadingListStart
+  \resumeProjectHeading
+    {\textbf{Personal Developer Portfolio Website} $|$ \textit{HTML5, CSS3, JavaScript, Vercel}}
+    {\href{https://aayushharal.vercel.app/}{aayushharal.vercel.app}}
+    \resumeItemListStart
+      \resumeItem{Designed and built a responsive single-page portfolio with persistent dark/light theme switching and mobile-first navigation.}
+      \resumeItem{Implemented lightweight scroll-reveal animations, accessible semantic HTML, Open Graph metadata, sitemap.xml, and robots.txt.}
+      \resumeItem{Integrated client-side validated contact form, Google Form fallback, automated PDF resume pipeline, and continuous deployment via GitHub (\href{https://github.com/AayushHaral/aayushharal05}{github.com/AayushHaral/aayushharal05}).}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%----------CERTIFICATIONS & VIRTUAL INTERNSHIPS----------
+\section{Certifications \& Virtual Internships}
+\resumeSubHeadingListStart
+  \resumeProjectHeading{\textbf{Advanced Robotics Using AI \& IoT}}{Aug 2026}
+    \resumeItemListStart
+      \resumeItem{EduSkills Academy --- 8-week virtual internship $|$ Grade: Outstanding}
+    \resumeItemListEnd
+  \resumeProjectHeading{\textbf{Full Stack PHP Development}}{Mar 2026}
+    \resumeItemListStart
+      \resumeItem{EduSkills Academy --- 10-week virtual internship $|$ Credential ID: 621033}
+    \resumeItemListEnd
+  \resumeProjectHeading{\textbf{Ethical Hacking}}{Dec 2025}
+    \resumeItemListStart
+      \resumeItem{EduSkills Academy --- 10-week virtual internship $|$ Grade: Outstanding}
+    \resumeItemListEnd
+  \resumeProjectHeading{\textbf{Zscaler Zero Trust Cloud Security}}{Sep 2025}
+    \resumeItemListStart
+      \resumeItem{EduSkills Academy --- 10-week virtual internship $|$ Grade: Excellent}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%----------WORKSHOPS & TECHNICAL EVENTS----------
+\section{Workshops \& Technical Events}
+\resumeSubHeadingListStart
+  \resumeProjectHeading
+    {\textbf{AIML, Deep Learning \& Generative AI} --- \textit{30-Hour Hands-On Training Workshop}}{Oct 5 -- Oct 19, 2026}
+    \resumeItemListStart
+      \resumeItem{Organized by Computer Engineering Department, Guru Gobind Singh College of Engineering \& Research Centre, Nashik, in collaboration with SoftCrowd Technologies, Nashik.}
+    \resumeItemListEnd
+  \resumeProjectHeading
+    {\textbf{Agentic AI Workshop} --- \textit{5-Day Hands-On Training Workshop}}{Sep 7 -- Sep 13, 2026}
+    \resumeItemListStart
+      \resumeItem{Organized by Computer Engineering Department, Guru Gobind Singh College of Engineering \& Research Centre, Nashik, in collaboration with YSM Info Solution Nashik and AI Leela Nashik.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%----------PROFESSIONAL AFFILIATIONS----------
+\section{Professional Affiliations}
+\resumeSubHeadingListStart
+  \resumeProjectHeading
+    {\textbf{Association for Computing Machinery (ACM)} --- \textit{Student Member}}{Member ID: \#9834869}
+    \resumeItemListStart
+      \resumeItem{Active member engaging with computing research through the ACM Digital Library and adhering to the ACM Code of Ethics.}
+    \resumeItemListEnd
+\resumeSubHeadingListEnd
+
+%----------ADDITIONAL INFORMATION----------
+\section{Additional Information}
+\begin{itemize}[leftmargin=0.1in, label={}]
+    \small{\item{
+     \textbf{Interests:} Coding \& Problem Solving, Learning New Technologies, Web Designing, Listening to Music \\
+     \textbf{WhatsApp:} \href{https://wa.me/919503423644}{+91 95034 23644} $|$ \textbf{Location:} Nashik, Maharashtra, India
+    }}
+\end{itemize}
+
+\end{document}
